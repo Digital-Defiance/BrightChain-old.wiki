@@ -6,7 +6,7 @@ It is both the storage and message passing system of the entire network. It will
 
 It has lower overhead than blockchain and traditional P2P delivery.
 
-It's core is based on [The Owner-Free File System](https://en.wikipedia.org/wiki/OFFSystem).
+It's core is based on [The Owner-Free File System](https://en.wikipedia.org/wiki/OFFSystem) principle.
 
 ## Sprints
 
