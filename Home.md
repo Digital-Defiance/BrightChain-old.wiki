@@ -1,0 +1,22 @@
+# Welcome to BrightChain
+
+BrightChain is the backbone of The Revolution Network.
+
+It is both the storage and message passing system of the entire network. It will be designed to house every byte of data for the entire world one day. The goal is to store Everything in BrightChain.
+
+It has lower overhead than blockchain and traditional P2P delivery.
+
+## Sprints
+
+### Current
+* 6/16/21 - Sprint: Sagan-Roddenberry
+  Engage!
+  I am working on a time-as-available basis and my sprints are not time boxed at the moment. Ideally would be 1-2w.
+  The current sprint's goal is to complete the work already begun without ticket management in place, which is basically trying to get to a place where blocks can be stored and made available on the block api website. You can pull and inspect any block on the chain-however they're all random data or highly correlated with random data.
+  What you need is the right assemblage order of blocks, "recipe"
+  this can itself be contained in a public block for public data, thus reducing your url down to a single request id.
+  however you can keep that final "recipe" to yourself.
+  the data will all be out there, and kept for at least as long as you requested it.
+
+### Past
+* As of 6/16/21 - work was not being tracked and is probably still going to be spotty :)
