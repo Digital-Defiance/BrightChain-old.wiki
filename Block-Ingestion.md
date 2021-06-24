@@ -1,0 +1,1 @@
+![Ingestion basic structure](https://user-images.githubusercontent.com/3766240/123317367-ca7fc280-d4e2-11eb-893d-56277d8258d5.jpg)
