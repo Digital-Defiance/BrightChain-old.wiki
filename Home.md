@@ -22,3 +22,9 @@ It's core is based on [The Owner-Free File System](https://en.wikipedia.org/wiki
 
 ### Past
 * As of 6/16/21 - work was not being tracked and is probably still going to be spotty :)
+
+### Future (vaguely) Projected Milestones
+* Milestone 1: BrightChain block store / BCFS online with no costing implemented.
+* Milestone 2: authentication/login/account management, etc
+* Milestone 3: energy tracking/costing and possibly reputation maths
+* Milestone 4: brightchain vm / digital contracts
