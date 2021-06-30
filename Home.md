@@ -12,11 +12,13 @@ It's core is based on [The Owner-Free File System](https://en.wikipedia.org/wiki
 Our GitHub flows now simul-push to two docker hub orgs/repos. Although BrightChain is a subset of The Revolution Network logically, these are just mirrored namespaces for now.
 
 Example:
-- This run:
-  - - https://github.com/The-Revolution-Network/BrightChain/runs/2953974572?check_suite_focus=true
-  produces these artifacts with the same hash:
-  - - https://hub.docker.com/layers/156388144/brightchain/core/986894444/images/sha256-138de9f8fcf4f43030475bc9b42a545c541180149890bbf502460326a50b5191?context=explore
-  - - https://hub.docker.com/layers/156388136/therevolutionnetwork/brightchain/986894444/images/sha256-138de9f8fcf4f43030475bc9b42a545c541180149890bbf502460326a50b5191?context=explore
+  - This run
+
+       https://github.com/The-Revolution-Network/BrightChain/runs/2953974572?check_suite_focus=true
+
+       produces these artifacts with the same hash:
+     - https://hub.docker.com/layers/156388144/brightchain/core/986894444/images/sha256-138de9f8fcf4f43030475bc9b42a545c541180149890bbf502460326a50b5191?context=explore
+     - https://hub.docker.com/layers/156388136/therevolutionnetwork/brightchain/986894444/images/sha256-138de9f8fcf4f43030475bc9b42a545c541180149890bbf502460326a50b5191?context=explore
 
 ## Sprints
 
