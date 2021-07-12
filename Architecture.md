@@ -9,4 +9,5 @@
                                                           \/
                                                  [BrightChain Service]
                                                            (whitener, etc)
+                                                           (basic file ingestion, retrieval, helpers, etc)
 ```
