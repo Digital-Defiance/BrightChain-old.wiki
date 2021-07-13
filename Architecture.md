@@ -11,3 +11,4 @@
                                                            (whitener, etc)
                                                            (basic file ingestion, retrieval, helpers, etc)
 ```
+https://github.com/The-Revolution-Network/BrightChain/discussions/42
