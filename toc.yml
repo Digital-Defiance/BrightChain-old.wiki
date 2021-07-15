@@ -1,8 +1,10 @@
 - name: Home
   href: Home.md
-- name: Block-Ingestion
+- name: Architecture
+  href: Architecture.md
+- name: Block Ingestion
   href: Block-Ingestion.md
-- name: Collaboration
-  href: Collaboration.md
+- name: Collaboration and Support
+  href: Collaboration-and-Support.md
 - name: Team
   href: Team.md
