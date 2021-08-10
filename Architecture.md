@@ -3,9 +3,9 @@
 
 For a given node:
 ```
-                         (via rest/graphql/odata)
-                                   API                           (Blazor REST + GraphQL + OData)
-             [EF Provider] <------------------> [BrightChain API Node] 
+
+                                                                (Blazor REST + GraphQL + OData)
+                                                 [BrightChain API Node] 
                                                           || (internal communication)
                                                           ||
                                                           \/         (whitener, basic file ingestion, retrieval, helpers, etc)
@@ -13,7 +13,7 @@ For a given node:
                                                           ||
                                                           ||
                                                           \/
-                                             (Connect to other nodes via Dapr)
+                                             (Connect to other nodes via Orleans)
 
 ```
 https://github.com/The-Revolution-Network/BrightChain/discussions/42
