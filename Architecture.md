@@ -13,7 +13,7 @@ For a given node:
                                                           ||
                                                           ||
                                                           \/
-                                             (Connect to other nodes via Orleans)
+                                             (Connect to other nodes via custom TCP/UDP)
 
 ```
 https://github.com/The-Revolution-Network/BrightChain/discussions/42
