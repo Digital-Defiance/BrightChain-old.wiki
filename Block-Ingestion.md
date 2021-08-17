@@ -1,1 +1,24 @@
+# Block Ingestion / Lifecycle
+
+1. Life begins as either a File or a ChainLinq data object.
+
+2. The file is broken up into blocks by blocksize.
+
+3. Each block is joined with presently 4 (Tuple count 5) randomizer blocks which are either brand new or reused bright-blocks and randomizers.
+
+4. A handle block is made that is a list of the hashes of the randomizer blocks used and the resultant bright-blocks from the brightening process.
+
+5. The handle block is either pocketed, leaving only the bright-blocks in-chain/pool, or stored.
+  - Public CBL blocks (whether user-encrypted prior to ingestion or not) must be accepted by the network, relative to reputation rules, etc.
+  - Private CBL blocks are limited in scope/usefulness to the nodes within quorum, which is the scope of the encryption keys themselves. These may be accepted/ingested into brightchain locally or refused according to node preferences.
+
+Time passes.
+
+6. A user presents either the 5 addresses of the tuple stripe making up the CBL or the single address of the CBL if committed to chain.
+
+7. The network retrieves the remainder of the blocks from the CBL and aligns them for re-constitution.
+
+8. The randomizers are all tossed and the recreated identifiable "Source" blocks are the result. Take care while keeping these in memory to not commit them to chain and treat them as Source blocks which are not directly committable without brightening.
+
+
 ![Ingestion basic structure](https://user-images.githubusercontent.com/3766240/123317367-ca7fc280-d4e2-11eb-893d-56277d8258d5.jpg)
