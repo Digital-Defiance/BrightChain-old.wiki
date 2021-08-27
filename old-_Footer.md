@@ -1,0 +1,5 @@
+[TOC](https://github.com/The-Revolution-Network/brightChainAPI/wiki/Home) | [Intro](https://github.com/The-Revolution-Network/brightChainAPI/wiki/Introduction) | [1 - Arch](https://github.com/The-Revolution-Network/brightChainAPI/wiki/Architecture) | [2 - Auth](https://github.com/The-Revolution-Network/brightChainAPI/wiki/Authentication) | [3 - Quarum](https://github.com/The-Revolution-Network/brightChainAPI/wiki/Quarum) | [4 - Identity/Reputation](https://github.com/The-Revolution-Network/brightChainAPI/wiki/Reputation) | [5 - Contracts/Crypto](https://github.com/The-Revolution-Network/brightChainAPI/wiki/Cryptography)
+***
+Documentation updated regularly. You can pull the revision history if you check out the wiki's git repo.
+
+Please consider joining. Doesn't matter if you're new to coding or crypto. I/We can help! [Devel &amp; Collab](https://github.com/The-Revolution-Network/brightChainAPI/wiki/Developing-and-Collaboration)
