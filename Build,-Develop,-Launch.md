@@ -15,6 +15,9 @@ cd BrightChain
 dotnet test All.sln
 ```
 
+# Edit
+Use Visual Studio 2022 (preview at this time)
+
 # Launch to production
 First create a volume called brightchain-ssl and place the brightchain.pfx cert within it.
 If already created, proceed:
