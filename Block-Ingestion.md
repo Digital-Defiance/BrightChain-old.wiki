@@ -20,5 +20,10 @@ Time passes.
 
 8. The randomizers are all tossed and the recreated identifiable "Source" blocks are the result. Take care while keeping these in memory to not commit them to chain and treat them as Source blocks which are not directly committable without brightening.
 
-
-![Ingestion basic structure](https://user-images.githubusercontent.com/3766240/123317367-ca7fc280-d4e2-11eb-893d-56277d8258d5.jpg)
+# Ingestion diagram
+```
+ | File Source | Randomizers A-D       | Output Blocks |
+ +-------------+-----+-----+-----+-----+---------------+
++-------------+-----+-----+-----+-----+---------------+
++-------------+-----+-----+-----+-----+---------------+
+```
