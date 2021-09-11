@@ -33,13 +33,14 @@ Time passes.
  +-------------+-----+-----+-----+-----+---------------+
  | SN          | RNA | RNB | RNC | RND | BN            |
  +-------------+-----+-----+-----+-----+---------------+
-   ^ Discard   [ ________ Keep Hashes of These ________|
+   ^ Discard   [ ________ Keep Hashes of These ________]
      this
      column
 ```
 1) Divide file into N blocks by block size
 2) XOR the source block bytewise with each of the randomizers, which a fraction of may be reused.
-3) Drop the source blocks and commit the bright blocks.
+ - S0[0...X] ^ R0A[0...X] ^ R0B[0...X] ^ R0C[0...X] ^ R0D[0...X] = B0[0...X]     (where X is block length in bytes)
+3) Drop the source blocks and commit the bright blocks (randomizers + highly random, cross correlated brightened blocks), R[0-N][A-D] and B[0-N].
 4) Collect the hashes of all the randomizers and bright block outputs and generate a CBL from the (in-order) list.
  - Those hashes are called the Constituent Block List or CBL
 
