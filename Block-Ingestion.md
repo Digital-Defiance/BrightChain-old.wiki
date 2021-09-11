@@ -14,11 +14,13 @@
 
 Time passes.
 
-6. A user presents either the 5 addresses of the tuple stripe making up the CBL or the single address of the CBL if committed to chain.
+6. A user presents either the 5 addresses of the tuple stripe, called a Bright Handle, making up the CBL or the single address of the CBL if committed to chain.
 
 7. The network retrieves the remainder of the blocks from the CBL and aligns them for re-constitution.
 
 8. The randomizers are all tossed and the recreated identifiable "Source" blocks are the result. Take care while keeping these in memory to not commit them to chain and treat them as Source blocks which are not directly committable without brightening.
+
+9. Upon ingestion, blocks are committed with a contracted lifetime that must be met. If the expiration is set, we will update a list of blocks expiring at that second. Another worker task will be responsible for looking at the expiring seconds since its last run and making sure those blocks have been flagged for garbage collection. Other processes may extend the block lifetimes and will update the ledger and give its own 'energy' to extend it, or do so on behalf of a user with their credit.
 
 # Ingestion diagram
 
