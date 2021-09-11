@@ -3,10 +3,21 @@
 git clone --recursive git@github.com:The-Revolution-Network/BrightChain.git
 ```
 
-# Build
+# Build BrightChain Engine
 ```
 cd BrightChain
 dotnet build All.sln
+```
+
+# Build BrightChain Engine nuget
+```
+TODO
+```
+
+# Build BrightChain docker container
+```
+cd BrightChain/src/BrightChain.API
+docker build -t brightchainapi:latest .
 ```
 
 # Test
@@ -16,9 +27,9 @@ dotnet test All.sln
 ```
 
 # Edit
-Use Visual Studio 2022 (preview at this time)
+Use Visual Studio 2022 (preview at this time) and open All.sln
 
-# Launch to production
+# Launch container to production
 First create a volume called brightchain-ssl and place the brightchain.pfx cert within it.
 If already created, proceed:
 ```
