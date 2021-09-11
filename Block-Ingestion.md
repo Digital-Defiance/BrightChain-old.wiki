@@ -33,8 +33,19 @@ Time passes.
  +-------------+-----+-----+-----+-----+---------------+
  | SN          | RNA | RNB | RNC | RND | BN            |
  +-------------+-----+-----+-----+-----+---------------+
+   ^ Discard   [ ________ Keep Hashes of These ________|
+     this
+     column
+```
 1) Divide file into N blocks by block size
 2) XOR the source block bytewise with each of the randomizers, which a fraction of may be reused.
 3) Drop the source blocks and commit the bright blocks.
 4) Collect the hashes of all the randomizers and bright block outputs and generate a CBL from the (in-order) list.
-```
+ - Those hashes are called the Constituent Block List or CBL
+
+# CBL Compilation
+- The raw binary data is basically just one hash after another, a row at a time with no padding:
+ - SHA256(R0A),SHA256(R0B),SHA256(R0C),SHA256(R0D),SHA256(B0)
+ - SHA256(R1A),SHA256(R1B),SHA256(R1C),SHA256(R1D),SHA256(B1)
+ - ...
+ - SHA256(RNA),SHA256(RNB),SHA256(RNC),SHA256(RND),SHA256(BN)
