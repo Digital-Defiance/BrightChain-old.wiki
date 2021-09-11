@@ -10,7 +10,12 @@ dotnet build All.sln
 ```
 
 # Build BrightChain Engine nuget
+Install nuget 6.0+ [Download](https://www.nuget.org/downloads)
+Make sure to add ~/.nuget/packages as a local source to Visual Studio and use dotnet 
 ```
+cd BrightChain
+dotnet pack All.sln
+nuget add .... ~/.nuget/packages (?)
 TODO
 ```
 
