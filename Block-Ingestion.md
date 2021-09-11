@@ -21,9 +21,20 @@ Time passes.
 8. The randomizers are all tossed and the recreated identifiable "Source" blocks are the result. Take care while keeping these in memory to not commit them to chain and treat them as Source blocks which are not directly committable without brightening.
 
 # Ingestion diagram
+
 ```
- | File Source | Randomizers A-D       | Output Blocks |
+ | File Source | Randomizers A-D       | Bright Blocks |
  +-------------+-----+-----+-----+-----+---------------+
-+-------------+-----+-----+-----+-----+---------------+
-+-------------+-----+-----+-----+-----+---------------+
+ | S0          | R0A | R0B | R0C | R0D | B0            |
+ +-------------+-----+-----+-----+-----+---------------+
+ | S1          | R1A | R1B | R1C | R1D | B1            |
+ +-------------+-----+-----+-----+-----+---------------+
+ | ...         | ... | ... | ... | ... | B...          |
+ +-------------+-----+-----+-----+-----+---------------+
+ | SN          | RNA | RNB | RNC | RND | BN            |
+ +-------------+-----+-----+-----+-----+---------------+
+1) Divide file into N blocks by block size
+2) XOR the source block bytewise with each of the randomizers, which a fraction of may be reused.
+3) Drop the source blocks and commit the bright blocks.
+4) Collect the hashes of all the randomizers and bright block outputs and generate a CBL from the (in-order) list.
 ```
