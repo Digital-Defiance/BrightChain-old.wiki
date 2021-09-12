@@ -1,3 +1,12 @@
+# Requirements
+- 64 bit recommended
+- >16 GB memory required
+- 32+ GB memory recommended
+- Windows 10+ recommended
+- Visual Studio 2022 recommended, Rider EAP otherwise (as of 9/12/21)
+- Docker Desktop for windows recommended
+- Recommend Windows Terminal for command line with a Git Bash session
+
 # Clone
 ```
 git clone --recursive git@github.com:The-Revolution-Network/BrightChain.git
