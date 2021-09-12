@@ -1,6 +1,6 @@
 # Requirements
 - 64 bit recommended
-- >16 GB memory required
+- \>16 GB memory required
 - 32+ GB memory recommended
 - Windows 10+ recommended
 - Visual Studio 2022 recommended, Rider EAP otherwise (as of 9/12/21)
