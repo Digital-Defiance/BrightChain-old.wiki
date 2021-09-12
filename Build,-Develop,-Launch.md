@@ -12,6 +12,9 @@
 git clone --recursive git@github.com:The-Revolution-Network/BrightChain.git
 ```
 
+# Develop
+- Use Visual Studio 2022 (preview at this time) and open All.sln
+
 # Build BrightChain Engine
 ```
 cd BrightChain
@@ -39,9 +42,6 @@ docker build -t brightchainapi:latest .
 cd BrightChain
 dotnet test All.sln
 ```
-
-# Edit
-- Use Visual Studio 2022 (preview at this time) and open All.sln
 
 # Get LetsEncrypt certs for production
 ```
