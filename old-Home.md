@@ -37,7 +37,7 @@ End of 5/8 update.
 ## Architecture
 - ### [Part 1: The Soup Market](https://github.com/The-Revolution-Network/brightChainAPI/wiki/Architecture)
 - ### [Part 2: Authentication](https://github.com/The-Revolution-Network/brightChainAPI/wiki/Authentication)
-- ### [Part 3: Identity and Central Authority - The Quarum](https://github.com/The-Revolution-Network/brightChainAPI/wiki/Quarum)
+- ### [Part 3: Identity and Central Authority - The Quorum](https://github.com/The-Revolution-Network/brightChainAPI/wiki/Quorum)
 - ### [Part 4: Reputation and Valuation](https://github.com/The-Revolution-Network/brightChainAPI/wiki/Reputation)
 - ### [Part 5: Digital Contracts and Secure Virtual Machine](https://github.com/The-Revolution-Network/brightChainAPI/wiki/Cryptography)
 ## Collaboration
