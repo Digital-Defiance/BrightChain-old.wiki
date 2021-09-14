@@ -9,7 +9,7 @@
 
 # Clone
 ```
-git clone --recursive git@github.com:The-Revolution-Network/BrightChain.git
+git clone --recursive git@github.com:BrightChain/BrightChain.git
 ```
 
 # Develop
