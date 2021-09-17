@@ -1,4 +1,4 @@
-## From https://www.crockford.com/base32.html
+From https://www.crockford.com/base32.html
 
 <div id="blog">
 <time>2019-03-04</time>
