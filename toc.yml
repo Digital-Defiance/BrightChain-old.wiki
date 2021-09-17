@@ -2,6 +2,8 @@
   href: Home.md
 - name: Architecture
   href: Architecture.md
+- name: Base32
+  href: Base32.md
 - name: Block Ingestion
   href: Block-Ingestion.md
 - name: Build, Develop, Launch
