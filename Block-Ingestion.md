@@ -55,7 +55,7 @@ Time passes.
 
 # Bright Address
 - A Bright Address is the sha256 hash, or address of a block you wish to access. These are usually Constituent Block List or CBL blocks that contain the "recipe" to put the source back together.
-- A Bright Address will likely be the raw hash put in Crockford Base32
+- A Bright Address will likely be the raw hash put in Bitcoin Base58
 - https://{hash}.brightchain.net or https://brightchain.net/b/{hash}
 
 # Bright Handle
