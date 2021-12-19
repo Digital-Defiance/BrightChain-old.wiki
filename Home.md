@@ -25,7 +25,10 @@ Example:
 ## Sprints
 
 ### Current
-* Stardate 99055.69 {6/16/21} - [Sprint: Sagan-Roddenberry](https://github.com/The-Revolution-Network/BrightChain/projects/1)
+* 12/19/21 - [Sprint: Sagan-Roddenberry](https://github.com/orgs/BrightChain/projects/1/views/1)
+  - Health has severely impacted all work. I am not contributing much anywhere.
+
+* Stardate 99055.69 {6/16/21} - [Sprint: Sagan-Roddenberry](https://github.com/orgs/BrightChain/projects/1/views/1)
   -  Engage!
   -  I am working on a time-as-available basis and my sprints are not time boxed at the moment. Ideally would be 1-2w.
   -  The current sprint's goal is to complete the work already begun without ticket management in place, which is basically trying to get to a place where blocks can be stored and made available on the block api website. You can pull and inspect any block on the chain-however they're all random data or highly correlated with random data.
