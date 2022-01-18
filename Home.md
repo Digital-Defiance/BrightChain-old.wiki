@@ -10,6 +10,9 @@ It's core is based on [The Owner-Free File System](https://en.wikipedia.org/wiki
 
 On top of the BrightChain block store, we then build an entire distributed application infrastructure with digital contracts of these subchains and doing computational work on one or more blocks and storing the resultant blocks elsewhere. One of the main focuses will be a social network and reputation system, but there will be a place for voting on matters from sitewide to local to governmental to global.
 
+## The Big Picture
+Check out the wiki page, "[The Big Picture](https://github.com/BrightChain/BrightChain/wiki/Big-Picture)"
+
 ## Docker Hub
 Our GitHub flows now simul-push to two docker hub orgs/repos. Although BrightChain is a subset of The Revolution Network logically, these are just mirrored namespaces for now.
 
