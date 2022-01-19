@@ -12,3 +12,5 @@ I've recently had a few thoughts I just wanted to get down and will write up bet
 - If desired percentage is 2/3, create a total of 3 copies of the input data, end to end
 - Brighten Data
 - Distribute brightened shards to quorum
+
+Come to think of it- we could just AES encrypt the data to be anonymized with a random key, put the data itself into brightchain, keep the key to the quorum- but somehow that key then needs to be sharded so a majority/specified percentage of holders must assemble to get the key/data. It is much harder to shard small amounts of data. Also the original concept was mathematically guaranteed anonymity with the original data gone, and meaningless data in its place unless the right number of trusted people assembled.
